@@ -1,0 +1,11 @@
+fb3 source backup, build 95 (2026-12-04).
+
+Restore:
+  curl -H 'Accept: application/vnd.github.raw' https://api.github.com/repos/abdonateai92-star/masiret-lagheb/contents/source-backup/fb3_src_b95.partN.txt  (N = 1..5)
+  cat fb3_src_b95.part1.txt fb3_src_b95.part2.txt fb3_src_b95.part3.txt fb3_src_b95.part4.txt fb3_src_b95.part5.txt | base64 -d > fb3_src.tgz
+  tar xzf fb3_src.tgz
+
+Tarball sha256: 6eb420b927dbf7d5477d23cf3452546c0e9b98505b0db2f3b5fc4f14e5c43ac4
+Tarball size: 4,955,991 bytes, 238 files. Base64 source length 6,607,988 chars split as 4 x 1,440,000 + 847,988 (each part has a trailing newline added by the web editor; base64 -d ignores them).
+
+fb3_src.tgz.b64.txt is the older b90 backup, superseded by this one.
